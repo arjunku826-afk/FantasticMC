@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://discord.gg/Ug4mR2PBZ"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white"></a>
-  <a href="https://<your-username>.github.io/fantasticmc/"><img alt="Website" src="https://img.shields.io/badge/Website-FantasticMC-1E90FF"></a>
+  <a href="https://arjunku826-afk.github.io/FantasticMC.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-FantasticMC-1E90FF"></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 ## Links
 
 - **Discord:** [discord.gg/Ug4mR2PBZ](https://discord.gg/Ug4mR2PBZ). Ask questions, report bugs and see news first.
-- **Website:** [FantasticMC site](https://<your-username>.github.io/fantasticmc/). Replace `<your-username>` with your GitHub username once GitHub Pages is on.
+- **Website:** [FantasticMC site](https://arjunku826-afk.github.io/FantasticMC.github.io).
 - **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
 ## Screenshots
@@ -51,7 +51,7 @@
 
 ## Android app
 
-The app source and APK builds live in a separate repository: [FantasticMC Android](https://arjunku826-afk.github.io/FantasticMC.github.io/#).
+The app source and APK builds live in a separate repository: [FantasticMC Android](https://github.com/arjunku826-afk/fantasticmc-android).
 
 ## Versions
 
