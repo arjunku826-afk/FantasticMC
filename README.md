@@ -51,7 +51,7 @@
 
 ## Android app
 
-The app source and APK builds live in a separate repository: [FantasticMC Android](https://github.com/<your-username>/fantasticmc-android).
+The app source and APK builds live in a separate repository: [FantasticMC Android](https://arjunku826-afk.github.io/FantasticMC.github.io/#).
 
 ## Versions
 
