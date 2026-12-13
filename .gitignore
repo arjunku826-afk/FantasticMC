@@ -1,0 +1,13 @@
+# Android build output
+build/
+.gradle/
+*.iml
+.idea/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+# secrets
+.env
+credentials.json
