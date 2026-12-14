@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/banner.jpg" alt="Minecraft-style illustration of a stone workshop" width="100%">
+  <img src="docs/banner.jpg" alt="FantasticMC banner: Minecraft sunset landscape with the logo" width="100%">
 </p>
 
 > **Not affiliated with Mojang or Microsoft.** Minecraft is a trademark of Mojang Synergies AB.
@@ -67,4 +67,4 @@ Come to the [Discord](https://discord.gg/Ug4mR2PBZ) to talk with other players, 
 
 ## License
 
-No license has been chosen yet. Until one is added, all rights are reserved by the author.
+This project is released under the [MIT License](LICENSE). The FantasticMC logo, name and artwork are not covered by this license.
