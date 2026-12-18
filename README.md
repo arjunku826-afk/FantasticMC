@@ -22,7 +22,7 @@
 
 ## Links
 
-- **Discord:** [discord.gg/Ug4mR2PBZ](https://discord.gg/Ug4mR2PBZ). Ask questions, report bugs and see news first.
+- **Discord:** [discord.gg/Ug4mR2PBZ](https://discord.gg/UuWZbeqbTj). Ask questions, report bugs and see news first.
 - **Website:** [FantasticMC site](https://arjunku826-afk.github.io/FantasticMC.github.io).
 - **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
@@ -63,7 +63,7 @@ Some features are still being tested on real devices: the music player's seek an
 
 ## Community
 
-Come to the [Discord](https://discord.gg/Ug4mR2PBZ) to talk with other players, share feedback and follow updates.
+Come to the [Discord](https://discord.gg/UuWZbeqbTj) to talk with other players, share feedback and follow updates.
 
 ## License
 
