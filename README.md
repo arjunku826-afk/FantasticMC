@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/Ug4mR2PBZ"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white"></a>
-  <a href="https://arjunku826-afk.github.io/FantasticMC.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-FantasticMC-1E90FF"></a>
+  <a href="https://discord.gg/UuWZbeqbTj"><img alt="Join the Discord" src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white"></a>
+  <a href="https://arjunku826-afk.github.io/ShiroMC/"><img alt="Website" src="https://img.shields.io/badge/Website-FantasticMC-1E90FF"></a>
 </p>
 
 <p align="center">
