@@ -22,7 +22,7 @@
 
 ## Links
 
-- **Discord:** [discord.gg/Ug4mR2PBZ](https://discord.gg/UuWZbeqbTj). Ask questions, report bugs and see news first.
+- **Discord:** [ShiroMC client ](https://discord.gg/UuWZbeqbTj). Ask questions, report bugs and see news first.
 - **Website:** [FantasticMC site](https://arjunku826-afk.github.io/FantasticMC.github.io).
 - **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
